@@ -2,7 +2,7 @@
 
 **Bills made painless.** A self-hosted bill-pay app with an iOS-feeling swipe deck — and an AI playbook that lets your AI assistant actually pay the bills for you.
 
-![Payer](static/logo_dark.png)
+![Payer](static/logo_signin.png)
 
 ## What to know before you start
 
