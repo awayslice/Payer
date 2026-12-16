@@ -4,6 +4,17 @@
 
 ![Payer](static/logo_dark.png)
 
+## What to know before you start
+
+Payer is experimental software that hands real financial actions to an AI. That's powerful, so build in your own guardrails:
+
+- **Start with a gift card**, not your real credit card — load it with only what you'd comfortably lose. It's the single best protection against something going wrong.
+- **Review every payment.** The app records confirmation numbers; check them against your statements.
+- **Your AI acts with the access you give it.** An email inbox and a payment method is all it needs — scope both deliberately.
+- **Bills are paid by real services** (portals, check-mailing). Their fees and errors are yours to catch.
+
+This is a tool for people who understand what their AI is doing. If that's not you yet, watch it work on a few small bills before trusting it with bigger ones.
+
 ## What it is
 
 - **Snap a pic of a bill** — it's auto-named by payee (built-in OCR) and lands in a vertical swipe deck with real flywheel momentum, a whisper detent, and a drum effect where neighbors shrink and recede behind the front card.
